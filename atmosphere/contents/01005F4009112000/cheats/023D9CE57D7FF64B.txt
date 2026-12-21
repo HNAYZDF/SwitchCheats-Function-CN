@@ -1,0 +1,19 @@
+[无限 HP]
+01100000 01e6adfc 00000005
+01100000 01e6aea8 0000000a
+
+[无限 MP]
+01100000 01e6adf4 0000000a
+
+[宝石99999]
+04100000 01e6adf0 0001869f
+
+Also could you change the previous submitted title
+Nightmare Boy EUR 100
+to Nightmare Boy xci 102
+
+[网络收集 版权归作者]
+00000000 00000000 00000000
+
+[收集整理B站 hnayzdf]
+00000000 00000000 00000000
