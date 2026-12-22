@@ -58,7 +58,7 @@
 580F0000 07E38F20
 680F0000 00000000 00000000
 
-[勇者斗恶龙7 重制版 Ver1.1.0 金手指 by NeoGranzon、Az91、WiduraGoez、herowang、w552122353、QuietBrief6027、kindren、popura、pillowbasher、privatecodemaker]
+[勇者斗恶龙7 重制版 Ver1.1.0 金手指 作者 NeoGranzon、Az91、WiduraGoez、herowang、w552122353、QuietBrief6027、kindren、popura、pillowbasher、privatecodemaker]
 04000000 00B30734 B9411696
 04000000 0281819C 0B080128
 
@@ -370,7 +370,7 @@
 [伤害 ×1024]
 04000000 00E46334 6B142929
 
-[勇者斗恶龙7 by761699368]
+[勇者斗恶龙7 作者761699368]
 04000000 00882070 37000120
 04000000 008C4FB4 0B080128
 
@@ -380,7 +380,7 @@
 [人物经验倍率×10000]
 04000000 008C4FB4 0B085128
 
-[勇者斗恶龙7 重制版 Ver1.1.0 金手指 by NeoGranzon、Az91、WiduraGoez、QuietBrief6027]
+[勇者斗恶龙7 重制版 Ver1.1.0 金手指 作者 NeoGranzon、Az91、WiduraGoez、QuietBrief6027]
 04000000 04F8EA20 52807088
 04000000 04F8EA24 B9001AC8
 04000000 04F8EA28 16E93C17

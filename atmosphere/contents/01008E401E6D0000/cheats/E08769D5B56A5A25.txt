@@ -25,7 +25,7 @@
 040A0000 052EA9A8 00000001
 20000000
 
-[蓝精灵果实Sarsaparilla Multiplier]
+[蓝精灵果实Sarsaparilla]
 040A0000 04136B30 0B022108
 
 [网络收集 版权归作者]

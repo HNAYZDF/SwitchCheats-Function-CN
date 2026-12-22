@@ -1,4 +1,4 @@
-[圣兽之王 Unicorn Overlord v1.0.3 by-怪盗B]
+[圣兽之王 Unicorn Overlord v1.0.3 作者-怪盗B]
 580F0000 028D62B0
 580F1000 028CC268
 400B0000 00000000 0082A550

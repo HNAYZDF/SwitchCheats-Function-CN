@@ -75,7 +75,7 @@
 04000000 0296EA2C 1A8AC128 
 04000000 0150E744 B9408F6A
 
-[- khuong ツ - 60帧率（作者：TheDesconection）]
+[khuong ツ - 60帧率（作者：TheDesconection）]
 20000000
 
 [网络收集 版权归作者]

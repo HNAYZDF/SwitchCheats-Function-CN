@@ -1,4 +1,4 @@
-[master code 怪物獵人物語 v1.2.1 by.lulu5431]
+[master 代码 怪物獵人物語 v1.2.1 作者.lulu5431]
 04010000 032FCD80 B9400100
 04010000 032FCD84 176368FE
 04010000 032FCD88 00005431
@@ -96,7 +96,7 @@
 04010000 032FCBE8 52800008
 04010000 032FCBEC 176F7D03
 
-[Required code 必須碼]
+[必須碼]
 04010000 032FCF88 4B222129
 04010000 032FCF8C 176830D6
 04010000 032FCF90 00005431
@@ -152,7 +152,7 @@
 04010000 032FCDF8 52800000
 04010000 032FCDFC 176368EB
 
-[Active modifications 激活修改]
+[激活修改]
 04010000 032FCBC8 180000C7
 04010000 032FCBCC 180000D1
 04010000 032FCB40 180000C7
@@ -238,65 +238,65 @@
 04010000 00404B28 14BBE006
 04010000 00EDBFF4 149082F5
 
-[no harm to me 對我無傷]
+[對我無傷]
 04010000 032FCC44 00005431
 
-[5x damage 對敵傷害5倍]
+[5x 伤害 對敵傷害5倍]
 04010000 032FCC7C 00005431
 04010000 032FCC9C 00000005
 
-[up 100x damage ↑100倍]
+[提升 100x 伤害 ↑100倍]
 04010000 032FCC7C 00005431
 04010000 032FCC9C 00000064
 
-[max bond value 羈絆值最大]
+[最大债券价值羈絆值最大]
 04010000 032FCCBC 00005431
 04010000 032FCD0C 00005431
 
-[mounting level3 騎乘等級3]
+[安装水平3騎乘等級3]
 04010000 032FCD3C 00005431
 
-[task report immediately 任務立即報告]
+[任務立即報告]
 04010000 032FCBE4 00005431
 04010000 032FCB5C 00005431
 04010000 032FCB84 00005431
 
-[banner task exp 5x 看板任務經驗5倍]
+[横幅任务经验 5x 看板任務經驗5倍]
 04010000 032FCBAC 00005431
 04010000 032FCBC0 00000005
 
-[Up 50x ↑ 50倍]
+[提升 50x ↑ 50倍]
 04010000 032FCBAC 00005431
 04010000 032FCBC0 00000032
 
-[Commission task exp 5x 委托任務經驗5倍]
+[委托任务经验 5x 委托任務經驗5倍]
 04010000 032FCC0C 00005431
 04010000 032FCC20 00000005
 
-[grocery store free 雜貨店0元購]
+[雜貨店0元購]
 04010000 032FCD64 00005431
 
-[enhance armor without currency material 強化防具免貨幣素材]
+[強化防具免貨幣素材]
 04010000 032FCD8C 00005431
 
-[enhance weapon without currency material 強化武器免貨幣素材]
+[強化武器免貨幣素材]
 04010000 032FCDD4 00005431
 
-[money increased instead of decreased 錢不減反加]
+[錢不減反加]
 04010000 032FCE44 00005431
 
-[L: movement speed increase移動速度提昇]
+[L: movement 速度 increase移動速度提昇]
 80000040
 04010000 032FCE9C 00005431
 20000000
 
-[blending material changed to recovery potion 調和素材改為回復藥]
+[blending material changed recovery potion 調和素材改為回復藥]
 04010000 032FCF44 00005431
 
-[blending does not consume material 調和不消耗素材]
+[調和不消耗素材]
 04010000 032FCFBC 00005431
 
-[item are not consumed when used 道具使用不消耗]
+[道具 使用不消耗 道具使用不消耗]
 04010000 032FCF94 00005431
 
 [网络收集 版权归作者]

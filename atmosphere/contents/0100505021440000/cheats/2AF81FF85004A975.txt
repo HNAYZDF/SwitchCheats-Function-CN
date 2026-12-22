@@ -14,7 +14,7 @@
 04000000 009DDA80 B9001AC8
 04000000 00A40C54 0B1701B7
 
-[勇者斗恶龙7 重制版 Ver1.2.0 金手指 by NeoGranzon、Az91、WiduraGoez、herowang、w552122353、QuietBrief6027、kindren、popura、pillowbasher、privatecodemaker]
+[勇者斗恶龙7 重制版 Ver1.2.0 金手指 作者 NeoGranzon、Az91、WiduraGoez、herowang、w552122353、QuietBrief6027、kindren、popura、pillowbasher、privatecodemaker]
 04000000 00B30734 B9411696
 04000000 028181BC 0B080128
 

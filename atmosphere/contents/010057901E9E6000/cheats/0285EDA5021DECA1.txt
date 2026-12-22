@@ -7,7 +7,7 @@
 04000000 01D3D4BC 51000508
 04000000 01D0A06C BD400120
 
-[Underling Uprising 1.0 herowang原創代碼]
+[herowang 原创代码]
 04000000 01CF53E0 B9010A6A
 
 [對我無傷]

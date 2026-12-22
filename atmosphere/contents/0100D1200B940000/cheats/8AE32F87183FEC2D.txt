@@ -14,7 +14,7 @@
 04000000 01828964 1E231000
 04000000 0189BD0C BD401500
 
-[Zombie Rollerz: The Last Ship 1.0.0 herowang原創代碼]
+[herowang 原创代码]
 04000000 01C40498 B9401814
 
 [能量不減]
