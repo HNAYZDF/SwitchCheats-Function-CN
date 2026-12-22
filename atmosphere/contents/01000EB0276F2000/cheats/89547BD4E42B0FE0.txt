@@ -1,3 +1,6 @@
+[Long Invulnerability 之后 Hit end]
+20000001
+
 [♯ 1. 无限生命]
 580E0000 08951C48
 580E1000 000012C8
