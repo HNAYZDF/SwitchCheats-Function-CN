@@ -1,6 +1,6 @@
 # 功能金手指 金手指镜像
 
-Switch 中文金手指镜像仓库：**功能金手指**，共 **8340** 个金手指文件。
+Switch 中文金手指镜像仓库：**功能金手指**，共 **8341** 个金手指文件。
 
 ## 内存卡目录
 
@@ -28,7 +28,7 @@ Switch 中文金手指镜像仓库：**功能金手指**，共 **8340** 个金�
 
 ## 索引文件
 
-- `catalog.json`：全部 8340 个金手指的 `tid`、`bid`、`path` 以及各类镜像地址前缀。
+- `catalog.json`：全部 8341 个金手指的 `tid`、`bid`、`path` 以及各类镜像地址前缀。
 - `mirrors.txt`：纯文本镜像地址，方便直接复制。
 - GitHub 仓库：https://github.com/HNAYZDF/SwitchCheats-Function-CN
 - GitHub Pages 首页：https://hnayzdf.github.io/SwitchCheats-Function-CN/
